@@ -5,9 +5,9 @@ window.API_URL = 'https://script.google.com/macros/s/AKfycbxxwfSjyrc_ZlMG6oTDTNF
 // ページ名（mini.html / mini-dev.html / mini-review.html）で、LINEミニアプリ（本番用・開発用・審査用）のIDに切り替える
 window.LIFF_IDS = {
   '': '',
-  'mini-dev': '',
-  'mini-review': '',
-  'mini': '',
+  'mini-dev': '2013490736-WlJqPRLr',
+  'mini-review': '2013490737-aWSr7B0t',
+  'mini': '2013490738-EU6Ei1O5',
 };
 (function () {
   var m = location.pathname.match(/(mini(?:-dev|-review)?)\.html$/);
